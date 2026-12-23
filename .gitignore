@@ -1,0 +1,10 @@
+# Khong bao gio day Token bi mat len GitHub!
+.env
+
+# Moi truong ao & cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
